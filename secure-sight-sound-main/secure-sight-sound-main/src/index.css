@@ -1,4 +1,4 @@
-@tailwind base;
+ @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
@@ -132,7 +132,11 @@
     animation: scan 3s linear infinite;
   }
 }
-
+@layer base{
+  #lovable-badge{
+    display : none !important;
+  }
+}
 @keyframes pulse-glow {
   0%, 100% { box-shadow: 0 0 20px hsl(187 95% 55% / 0.4); }
   50% { box-shadow: 0 0 50px hsl(187 95% 55% / 0.7); }
@@ -145,4 +149,4 @@
   0% { transform: translateY(-100%); opacity: 0; }
   50% { opacity: 1; }
   100% { transform: translateY(100%); opacity: 0; }
-}
+} 

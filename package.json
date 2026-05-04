@@ -4,6 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
+    "dev": "cd secure-sight-sound-main/secure-sight-sound-main && npm run dev",
+    "build": "cd secure-sight-sound-main/secure-sight-sound-main && npm run build",
+    "preview": "cd secure-sight-sound-main/secure-sight-sound-main && npm run preview",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
